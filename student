@@ -1,2 +1,2 @@
-print("Hello IoT")
-dodano analysis
+import pandas as pd
+print("Analiza IoT")
